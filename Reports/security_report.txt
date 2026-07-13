@@ -1,0 +1,21 @@
+Security Incident Report
+========================
+Generated At: 2026-06-20 16:47:03.039549
+
+Possible brute-force attack detected
+Severity: HIGH
+Username: root
+IP Address: 203.0.113.55
+Failed Attempts: 5
+Threat Score: 75
+Country: Russia
+Reputation: High Risk
+
+Possible brute-force attack detected
+Severity: MEDIUM
+Username: admin
+IP Address: 192.168.1.45
+Failed Attempts: 3
+Threat Score: 30
+Country: Unknown
+Reputation: Unknown
